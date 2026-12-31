@@ -25,7 +25,7 @@ jobs:
   pipeline:
     # Forks have no lab runner; without this the job would queue forever there.
     if: github.repository == 'Yaniv-Assaf-Lab/snbb_scheduler'
-    runs-on: [self-hosted, snbb-server]
+    runs-on: [self-hosted, Linux, X64]
     timeout-minutes: 2880   # 48 h; the driver stops itself at 47 h
     env:
       # Repository variables (Settings -> Secrets and variables -> Actions -> Variables).
